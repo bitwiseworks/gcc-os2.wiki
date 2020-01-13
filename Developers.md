@@ -26,7 +26,7 @@ These instructions assume you have the RPM/YUM environment installed. See http:/
 
 1. Install the necessary packages from RPM with:
 ```
-yum install ash libc-devel binutils zlib-devel gettext bison flex texinfo perl gmp-devel mpfr-devel mpc-devel python-devel python gcc gcc-c++ gcc-wlink libtool
+yum install ash make libc-devel binutils zlib-devel gettext bison flex texinfo perl gmp-devel mpfr-devel mpc-devel python-devel python gcc gcc-c++ gcc-wlink libtool
 ```
 2. Clone the source tree (e.g. to `gcc/master`).
 3. Make a build directory outside the source tree (e.g. `gcc/master-build`).
