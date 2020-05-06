@@ -36,7 +36,7 @@ export LANG=C
 
 # 1) To be run once after git clone or git pull.
 
-master/autogen.sh
+cd master && autogen.sh && cd ..
 
 # 2) To be run after 1) or each time you change configure options.
 
